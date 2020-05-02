@@ -17,3 +17,7 @@ Consider installing [TopIcons Plus](https://extensions.gnome.org/extension/1031/
 ## Note about Library Folder
 
 It is recommended to create a new folder on a non system drive or inside user folder like "Documents" to avoid any file collisions and have a nice structure.
+
+## Note for Blender Version Manager users
+
+Since Blender Launcher is written from scratch with a different concept in mind it is strongly recommended not to use a Root Folder as Library Folder. Otherwise delete all builds from Root Folder or move them to "\*Library Folder\*/daily" directory.
