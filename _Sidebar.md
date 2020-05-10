@@ -3,5 +3,7 @@
 - [**Library**](Library)
 - [**Downloads**](Downloads)
 ### :gear: [**Settings**](Settings)
+- [**Library Folder**](Settings#library-folder)
+- [**System**](Settings#system)
 ### :beetle: [**Report a bug**](Report-a-bug)
 ### :bulb: [**Request a feature**](Request-a-feature)
