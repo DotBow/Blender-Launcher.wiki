@@ -2,6 +2,6 @@
 ## [Main Window](Main-Window)
 ### [Library](Library)
 ### [Downloads](Downloads)
-## [Settings](Settings)
+## :gear: [Settings](Settings)
 ## [Report a bug](Report-a-bug)
 ## [Request a feature](Request-a-feature)
