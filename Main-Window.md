@@ -3,9 +3,17 @@
 ## Library
 
 Library tab is a place where all local builds are shown based on category. \
-Each category contains a list of items which represents a build information.
+Each category contains a list of items which represents a build information. \
+Build item shows following information from left to right:
+1. Version number
+1. Subversion number
+1. Branch name
+1. Date and time of build commit target
+1. Commit hash number
 
 ### Build Context Menu
+
+Build context menu can be accessed via right click on build item. It contains following features:
 
 #### Set As Favorite
 
@@ -28,3 +36,5 @@ Open folder containing selected build in system file explorer.
 Delete selected build from drive and remove it from Blender Launcher.
 
 ## Downloads
+
+Downloads tab is a place where all available official builds are shown based on category. 
