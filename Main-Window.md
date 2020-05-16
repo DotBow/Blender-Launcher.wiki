@@ -1,5 +1,13 @@
 ## Main Window
 
+**Main Window** is a face of Blender Launcher where all main features can be accessed. \
+The top horizontal menu bar contains following buttons from left to right:
+
+1. Settings Menu
+1. Wiki link
+1. Minimize to taskbar
+1. Minimize to tray
+
 ## Library
 
 Library tab is a place where all local builds are shown based on category. \
@@ -11,30 +19,45 @@ Library build item shows following information from left to right:
 1. Branch name
 1. Date and time of build commit target
 1. Commit hash number
+1. Number of running instances
+1. Favorite indicator
+
+Local builds loads from **Library Folder** corresponding to it file structure:
+
+<pre>
+|-- %Library Folder%
+    |-- .temp
+    |-- custom
+    |-- daily
+    |-- experimental
+    |-- stable
+</pre>
+
+* **.temp** folder is used to store downloaded *.zip and *.tar files.
+* **custom** folder is used to store builds downloaded by user manually (e.g. from [GraphicAll](https://blender.community/c/graphicall/))
+* **daily** folder is used to store [daily builds](https://builder.blender.org/download/)
+* **experimental** folder is used to store [experimental branches builds](https://builder.blender.org/download/branches/)
+* **stable** folder is used to store [stable builds](https://download.blender.org/release/)
+
+To use custom builds with Blender Launcher it should be placed inside **custom** folder manually:
+
+<pre>
+|-- %Library Folder%
+    |-- custom
+        |-- %custom blender build 1%
+        |-- %custom blender build 1%
+        |-- ...
+</pre>
 
 ### Build Context Menu
 
 Build context menu can be accessed via right click on build item. It contains following features:
 
-#### Set As Favorite
-
-Set selected build as favorite so it can be accessed from tray icon.
-
-#### Register Extension (Windows only)
-
-Silently register blend-file extension (show thumbnails in file explorer and use selected build as default to open .*blend files).
-
-#### Create Shortcut
-
-Create shortcut for selected build on desktop.
-
-#### Show Folder
-
-Open folder containing selected build in system file explorer.
-
-#### Delete From Drive
-
-Delete selected build from drive and remove it from Blender Launcher.
+* **Set As Favorite** - set selected build as favorite so it can be accessed from tray icon
+* **Register Extension (Windows only)** - silently register blend-file extension (show thumbnails in file explorer and use selected build as default to open .*blend files)
+* **Create Shortcut** - create shortcut for selected build on desktop
+* **Show Folder** - open folder containing selected build in system file explorer
+* **Delete From Drive** - delete selected build from drive and remove it from Blender Launcher
 
 ## Downloads
 
