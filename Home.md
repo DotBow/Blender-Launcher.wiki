@@ -4,4 +4,12 @@ Wikis purpose is to help present in-depth information about Blender Launcher in 
 
 ## Wiki Pages
 
-{% include_relative _sidebar.md %}
+### :rocket: [**Installation**](Installation)
+### :scroll: [**Main Window**](Main-Window)
+- [**Library**](Main-Window#library)
+- [**Downloads**](Main-Window#downloads)
+### :gear: [**Settings**](Settings)
+- [**Library Folder**](Settings#library-folder)
+- [**System**](Settings#system)
+### :beetle: [**Report a bug**](Report-a-bug)
+### :bulb: [**Request a feature**](Request-a-feature)
