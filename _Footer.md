@@ -1,3 +1,2 @@
 ***
-
-:sparkling_heart: Thanx for using Blender Launcher! Have a good day!
+💖 Thanx for using Blender Launcher! Have a good day!
