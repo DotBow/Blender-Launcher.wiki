@@ -1,2 +1,3 @@
 ## How to request a feature
-[Trello Board](https://trello.com/b/kWfu0FC7/blender-launcher)
+
+Blender Launcher is relatively new project, so it is always nice to hear feedback and requests from Blender community about how to improve user experience. The best place to discuss proposals is a [Blender Artists Community](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8) thread, however an issue template for [Feature request](https://github.com/DotBow/Blender-Launcher/issues/new?assignees=&labels=&template=feature_request.md&title=) is also available. To make things a bit more clear and predictable all main TODOs, proposals and issues can be found on [Trello Board](https://trello.com/b/kWfu0FC7/blender-launcher).
