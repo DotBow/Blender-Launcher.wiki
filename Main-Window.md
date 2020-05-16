@@ -1,12 +1,23 @@
 ## Main Window
 
-**Main Window** is a face of Blender Launcher where all main features can be accessed. \
+**Main Window** is a face of Blender Launcher where all main features can be accessed.
+
 The top horizontal menu bar contains following buttons from left to right:
 
 1. Settings Menu
 1. Wiki link
 1. Minimize to taskbar
 1. Minimize to tray
+
+**Main Window** layout consists of two main tabs:
+
+* **Library** - list of local builds ready to use
+* **Downloads** - list of available official builds
+
+The bottom status bar shows following information from left to right:
+
+1. Status of application
+1. Blender Launcher version number
 
 ## Library
 
