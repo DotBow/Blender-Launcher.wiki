@@ -4,7 +4,8 @@
 
 Library tab is a place where all local builds are shown based on category. \
 Each category contains a list of items which represents a build information. \
-Build item shows following information from left to right:
+Library build item shows following information from left to right:
+
 1. Version number
 1. Subversion number
 1. Branch name
@@ -37,4 +38,11 @@ Delete selected build from drive and remove it from Blender Launcher.
 
 ## Downloads
 
-Downloads tab is a place where all available official builds are shown based on category. 
+Downloads tab is a place where all available official builds are shown based on category. \
+Each category contains a list of items which represents a build information. \
+Downloadable build item shows following information from left to right:
+
+1. Version number
+1. Branch name
+1. Date and time of build commit target
+1. Commit hash number
