@@ -1,6 +1,6 @@
 ## How to install
 
-1. Download latest release for your OS from [releases page](https://github.com/DotBow/Blender-Launcher/releases)
+1. Download latest release for your OS from [releases page](https://github.com/DotBow/Blender-Launcher/releases/latest)
 1. Unpack **Blender Launcher.exe** file and place it somewhere on your drive
 1. Run **Blender Launcher.exe** file
 1. If this is a first launch, program will ask for choosing **Library Folder**
