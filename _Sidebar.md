@@ -5,5 +5,6 @@
 ### :gear: [**Settings**](Settings)
 - [**Library Folder**](Settings#library-folder)
 - [**System**](Settings#system)
+### :hammer_and_wrench: [**Development**](Development)
 ### :beetle: [**Report a bug**](Report-a-bug)
 ### :bulb: [**Request a feature**](Request-a-feature)
