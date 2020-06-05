@@ -6,8 +6,7 @@
 
 1. Install dependencies
 
-``$pipenv install`` or ``pipenv sync``
-
+``$ pipenv install`` or ``$ pipenv sync``
 
 1. Enter the virtual environment
 
