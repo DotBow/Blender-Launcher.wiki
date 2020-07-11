@@ -1,3 +1,9 @@
+## Requirements
+
+- Linux or Windows x64
+- Python 3.8
+- PyInstaller
+
 ## Using Pipenv
 
 1. Install pipenv
