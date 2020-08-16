@@ -6,6 +6,13 @@
 1. If this is a first launch, program will ask for choosing **Library Folder**
 1. Enjoy!
 
+## How to update
+
+1. Download latest release for your OS from [releases page](https://github.com/DotBow/Blender-Launcher/releases/latest)
+1. Quit running instance of Blender Launcher
+1. Unpack **Blender Launcher.exe** file and replace existing one
+1. Enjoy!
+
 ## Note for Windows users
 
 Don't use UAC protected folders like **Program Files** and don't run **Blender Launcher** with administration rights. It may cause unexpected behavior for program itself as well as Blender 3D.
