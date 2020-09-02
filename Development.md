@@ -2,7 +2,8 @@
 
 - Linux or Windows x64
 - Python 3.8
-- PyInstaller
+- PyInstaller 4.0
+- Pipenv
 
 ## Using Pipenv
 
@@ -21,3 +22,7 @@
 4. Run main.py
 
 ``$ pipenv run start``
+
+5. Building **Blender Launcher.exe** file for Windows 
+
+``$ .\build_win_singlefile.bat``
