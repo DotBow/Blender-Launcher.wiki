@@ -2,12 +2,15 @@
 
 - Linux or Windows x64
 - Python 3.8
-- PyInstaller 4.0
 - Pipenv
 
 ## Using Pipenv
 
-1. Install pipenv
+All actions should be performed under repository root folder.
+
+### Preparing virtual environment
+
+1. Install pipenv package
 
 ``$ pip install pipenv``
 
@@ -19,10 +22,22 @@
 
 ```$ pipenv shell```
 
-4. Run main.py
+### Running Blender Launcher as Python script (i.e. executing main.py)
 
 ``$ pipenv run start``
 
-5. Building **Blender Launcher.exe** file for Windows 
+### Building Blender Launcher executable file for Windows
+
+1. Run batch file
 
 ``$ .\build_win_singlefile.bat``
+
+2. Look for bundled app under _"Blender-Launcher\dist"_ folder
+
+### Building Blender Launcher executable file for Linux
+
+1. Run shell script file
+
+``$ .\build_linux_singlefile.sh``
+
+2. Look for bundled app under _"Blender-Launcher\dist"_ folder
