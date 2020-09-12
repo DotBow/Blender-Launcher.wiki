@@ -38,6 +38,6 @@ All actions should be performed under repository root folder.
 
 1. Run shell script file
 
-``$ .\build_linux_singlefile.sh``
+``$ . build_linux_singlefile.sh``
 
 2. Look for bundled app under _"Blender-Launcher\dist"_ folder
