@@ -13,6 +13,13 @@
 1. Unpack **Blender Launcher.exe** file and replace existing one
 1. Enjoy!
 
+From version 1.6.0 an automatic update feature was introduced:
+
+1. Press the "Update to version %.%.%" button on the right bottom corner
+1. Wait until downloading and extracting process is finished
+1. Wait for ~5-20 second while new version is configured and automatically launched
+1. Enjoy!
+
 ## Note for Windows users
 
 Don't use UAC protected folders like **Program Files** and don't run **Blender Launcher** with administration rights. It may cause unexpected behavior for program itself as well as Blender 3D.
