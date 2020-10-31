@@ -8,16 +8,18 @@
 
 ## How to update
 
+Manual update:
+
 1. Download latest release for your OS from [releases page](https://github.com/DotBow/Blender-Launcher/releases/latest)
 1. Quit running instance of Blender Launcher
 1. Unpack **Blender Launcher.exe** file and replace existing one
 1. Enjoy!
 
-From version 1.6.0 an automatic update feature was introduced:
+Automatic update (introduced in 1.6.0):
 
 1. Press the "Update to version %.%.%" button on the right bottom corner
 1. Wait until downloading and extracting process is finished
-1. Wait for ~5-20 second while new version is configured and automatically launched
+1. Wait for ~5-30 second while new version is configured and automatically launched
 1. Enjoy!
 
 ## Note for Windows users
