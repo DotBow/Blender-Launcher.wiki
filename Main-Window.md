@@ -25,10 +25,10 @@ Library tab is a place where all local builds are shown based on category. \
 Each category contains a list of items which represents a build information. \
 Library build item shows following information from left to right:
 
-1. Version number
-1. Subversion number
+1. Version number including subversion or phase (Alpha, Beta)
 1. Branch name
-1. Date and time of build commit target
+1. Date and time of build commit target \
+Note: builder.blender.org shows when build was uploaded to server
 1. Commit hash number
 1. Number of running instances
 1. Favorite indicator
