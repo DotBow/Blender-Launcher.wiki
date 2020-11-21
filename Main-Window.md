@@ -64,9 +64,10 @@ To use custom builds with Blender Launcher it should be placed inside **custom**
 
 Build context menu can be accessed via right click on build item. It contains following features:
 
-* **Set As Favorite** - set selected build as favorite so it can be accessed from tray icon
+* **Mark As Favorite** - set selected build as favorite so it can be accessed from tray icon
 * **Register Extension (Windows only)** - silently register blend-file extension (show thumbnails in file explorer and use selected build as default to open .*blend files)
 * **Create Shortcut** - create shortcut for selected build on desktop
+* **Create Symlink** - create [symbolic link](https://en.wikipedia.org/wiki/Symbolic_link) for selected build pointing to **%Library Folder%/blender_symlink**
 * **Show Folder** - open folder containing selected build in system file explorer
 * **Delete From Drive** - delete selected build from drive and remove it from Blender Launcher
 
