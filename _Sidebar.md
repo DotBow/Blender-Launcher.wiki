@@ -1,5 +1,6 @@
 ### :rocket: [**Installation**](Installation)
-### :scroll: [**Main Window**](Main-Window)
+### :star: [**Main Window**](Main-Window)
+- [**Main Window**](Main-Window#main-window)
 - [**Library**](Main-Window#library)
 - [**Downloads**](Main-Window#downloads)
 ### :gear: [**Settings**](Settings)
