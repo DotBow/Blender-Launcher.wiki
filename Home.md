@@ -7,9 +7,9 @@ It is always under construction so feel free to ask questions on [Blender Artist
 
 ### 🚀 [**Installation**](Installation)
 ### ⭐ [**User Interface**](User-Interface)
-- [**Main Window**](Main-Window#main-window)
-- [**Library**](Main-Window#library)
-- [**Downloads**](Main-Window#downloads)
+- [**Main Window**](User-Interface#main-window)
+- [**Library**](User-Interface#library)
+- [**Downloads**](User-Interface#downloads)
 ### ⚙️ [**Settings**](Settings)
 - [**Library Folder**](Settings#library-folder)
 - [**System**](Settings#system)
