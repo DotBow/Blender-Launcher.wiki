@@ -1,11 +1,12 @@
 ## Welcome to the Blender Launcher Wiki!
 
-Wikis purpose is to help present in-depth information about Blender Launcher in a useful way. It is always under construction so feel free to ask questions on [Blender Artists Community thread](https://blenderartists.org/t/blender-launcher-standalone-software-client).
+Wikis purpose is to help present in-depth information about Blender Launcher in a useful way. \
+It is always under construction so feel free to ask questions on [Blender Artists Community thread](https://blenderartists.org/t/blender-launcher-standalone-software-client).
 
 ## Wiki Pages
 
 ### 🚀 [**Installation**](Installation)
-### ⭐ [**Main Window**](Main-Window)
+### ⭐ [**User Interface**](User-Interface)
 - [**Main Window**](Main-Window#main-window)
 - [**Library**](Main-Window#library)
 - [**Downloads**](Main-Window#downloads)
