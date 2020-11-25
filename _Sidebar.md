@@ -1,5 +1,5 @@
 ### 🚀 [**Installation**](Installation)
-### ⭐ [**Main Window**](Main-Window)
+### ⭐ [**User Interface**](User-Interface)
 - [**Main Window**](Main-Window#main-window)
 - [**Library**](Main-Window#library)
 - [**Downloads**](Main-Window#downloads)
