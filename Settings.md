@@ -29,7 +29,7 @@ It have the following structure:
 
 ### Taskbar Icon Color
 
-Determines the color of the Blender Launcher icon in taskbar so it is both readable in light and dark system themes.
+Determines the color of the **Blender Launcher** icon in taskbar so it is both readable in light and dark system themes. \
 To apply changes application should be restarted.
 
 ### Launch When System Starts [Windows only]
