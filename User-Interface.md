@@ -60,9 +60,10 @@ To use custom builds with Blender Launcher it should be placed inside **custom**
         |-- ...
 </pre>
 
-### Build Context Menu
+### Library Build Context Menu
 
-Build context menu can be accessed via right click on build item. It contains following features:
+Build context menu can be accessed via right click on build item. \
+It contains following features:
 
 * **Mark As Favorite** - set selected build as favorite so it can be accessed from tray icon
 * **Register Extension (Windows only)** - silently register blend-file extension (show thumbnails in file explorer and use selected build as default to open .*blend files)
