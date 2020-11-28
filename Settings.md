@@ -7,8 +7,10 @@ All changes saved automatically.
 
 ## Library Folder
 
-**Library Folder** - a directory on hard drive, where all downloaded builds are stored.\
-It have the following structure:
+**Library Folder** - a directory on hard drive, where all downloaded builds are stored. \
+Please, read [Note for Windows users](Installation#note-for-windows-users) and [Note about Library Folder](Installation#note-about-library-folder) for additional information. \
+**Library Folder** have the following structure:
+
 <pre>
 |-- %Library Folder%
     |-- bl_symlink
