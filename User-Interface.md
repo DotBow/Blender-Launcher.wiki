@@ -37,18 +37,22 @@ Local builds loads from **Library Folder** corresponding to it file structure:
 
 <pre>
 |-- %Library Folder%
+    |-- bl_symlink
     |-- .temp
     |-- custom
     |-- daily
     |-- experimental
     |-- stable
+    |-- template
 </pre>
 
-* **.temp** folder is used to store downloaded *.zip and *.tar files.
+* **bl_symlink** is a symbolic link that creates via [library build context menu](User-Interface#library-build-context-menu)
+* **.temp** folder is used to store downloaded *.zip and *.tar files
 * **custom** folder is used to store builds downloaded by user manually (e.g. from [GraphicAll](https://blender.community/c/graphicall/))
 * **daily** folder is used to store [daily builds](https://builder.blender.org/download/)
 * **experimental** folder is used to store [experimental branches builds](https://builder.blender.org/download/branches/)
 * **stable** folder is used to store [stable builds](https://download.blender.org/release/)
+* **template** folder is used to store custom Blender preferences
 
 To use custom builds with Blender Launcher it should be placed inside **custom** folder manually:
 
