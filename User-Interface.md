@@ -33,37 +33,6 @@ Note: builder.blender.org shows when build was uploaded to server
 1. Number of running instances
 1. Favorite indicator
 
-Local builds loads from **Library Folder** corresponding to it file structure:
-
-<pre>
-|-- %Library Folder%
-    |-- bl_symlink
-    |-- .temp
-    |-- custom
-    |-- daily
-    |-- experimental
-    |-- stable
-    |-- template
-</pre>
-
-* **bl_symlink** is a symbolic link that creates via [library build context menu](User-Interface#library-build-context-menu)
-* **.temp** folder is used to store downloaded *.zip and *.tar files
-* **custom** folder is used to store builds downloaded by user manually (e.g. from [GraphicAll](https://blender.community/c/graphicall/))
-* **daily** folder is used to store [daily builds](https://builder.blender.org/download/)
-* **experimental** folder is used to store [experimental branches builds](https://builder.blender.org/download/branches/)
-* **stable** folder is used to store [stable builds](https://download.blender.org/release/)
-* **template** folder is used to store custom Blender preferences
-
-To use custom builds with Blender Launcher it should be placed inside **custom** folder manually:
-
-<pre>
-|-- %Library Folder%
-    |-- custom
-        |-- %custom blender build 1%
-        |-- %custom blender build 1%
-        |-- ...
-</pre>
-
 ### Library Build Context Menu
 
 Build context menu can be accessed via right click on build item. \
@@ -84,5 +53,5 @@ Downloadable build item shows following information from left to right:
 
 1. Version number
 1. Branch name
-1. Date and time of build commit target
+1. Upload date and time of build to server
 1. Commit hash number
