@@ -1,7 +1,5 @@
 ## Settings Window
 
-![Settings Window](https://raw.githubusercontent.com/DotBow/Blender-Launcher/master/wiki/settings_window.png)
-
 To open the **Settings Window** use button with gear icon on top left of the **Main Window**.\
 All changes saved automatically.
 
