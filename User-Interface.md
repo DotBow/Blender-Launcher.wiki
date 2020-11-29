@@ -33,6 +33,8 @@ Note: builder.blender.org shows when build was uploaded to server
 1. Number of running instances
 1. Favorite indicator
 
+Double clicking on library build item will automatically Launch build.
+
 ### Library Build Context Menu
 
 Build context menu can be accessed via right click on build item. \
@@ -56,3 +58,5 @@ Downloadable build item shows following information from left to right:
 1. Branch name
 1. Upload date and time of build to server
 1. Commit hash number
+
+Double clicking on downloadable build item will automatically start downloading.
