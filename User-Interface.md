@@ -43,7 +43,7 @@ It contains following features:
 * **Create Shortcut** - create shortcut for selected build on desktop.
 * **Create Symlink** - create [symbolic link](https://en.wikipedia.org/wiki/Symbolic_link) for selected build pointing to **%Library Folder%/blender_symlink**.
 * **Show Folder** - reveal folder containing selected build in system file explorer.
-* **Install Template** - install template for selected build.
+* **Install Template** - install template for selected build (check [template](Library-Folder#template) for more details).
 * **Delete From Drive** - delete selected build from drive and remove it from Blender Launcher.
 
 ## Downloads
