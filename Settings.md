@@ -69,7 +69,7 @@ Installs template on newly added build to Library tab.
 Adds specific instructions as if Blender was launching from the command line (after the blender executable i.e. **blender [args …]**). \
 For example, adding **-W** (force opening Blender in fullscreen mode) argument internally will produce following command:
 
-> %path to blender executable% -W
+`$ %path to blender executable% -W`
 
 List of commands can be found on Blender manual [Command Line Arguments](https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html) page.
 
@@ -78,4 +78,4 @@ List of commands can be found on Blender manual [Command Line Arguments](https:/
 Adds specific instructions as if Blender was launching from the command line (before the blender executable i.e. **[args …] blender**). \
 For example, adding **env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia** (force Blender to use dedicated graphics card) arguments internally will produce following command:
 
-> env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia nohup %path to blender executable% %startup arguments%
+`$ env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia nohup %path to blender executable% %startup arguments%`
