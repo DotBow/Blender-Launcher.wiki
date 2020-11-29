@@ -13,6 +13,7 @@ It is always under construction so feel free to ask questions on [Blender Artist
 ### ⚙️ [**Settings**](Settings)
 - [**Library Folder**](Settings#library-folder)
 - [**System**](Settings#system)
+### [**Library Folder**](Library-Folder)
 ### 🛠️ [**Development**](Development)
 ### 🐞 [**Report a bug**](Report-a-bug)
 ### 💡 [**Request a feature**](Request-a-feature)
