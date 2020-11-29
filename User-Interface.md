@@ -19,7 +19,7 @@ The bottom status bar shows following information from left to right:
 1. Status of application
 1. Blender Launcher version number
 
-## Library
+## Library Tab
 
 Library tab is a place where all local builds are shown based on category. \
 Each category contains a list of items which represents a build information. \
@@ -48,7 +48,7 @@ It contains following features:
 * **Install Template** - install template for selected build (check [template](Library-Folder#template) for more details).
 * **Delete From Drive** - delete selected build from drive and remove it from Blender Launcher.
 
-## Downloads
+## Downloads Tab
 
 Downloads tab is a place where all available official builds are shown based on category. \
 Each category contains a list of items which represents a build information. \
