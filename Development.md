@@ -3,7 +3,6 @@
 - Linux or Windows x64
 - Python 3.8
 - Pipenv
-- Visual Studio Code [optional]
 
 ## Using Pipenv
 
